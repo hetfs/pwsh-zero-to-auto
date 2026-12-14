@@ -1,9 +1,18 @@
+<div align="center">
+
 # pwsh-zero-to-auto
 
-PowerShell 7 from zero to a deployable automation script.
+**PowerShell 7 from zero to a deployable automation script.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PowerShell 7+](https://img.shields.io/badge/PowerShell-7%2B-blue.svg)](https://github.com/PowerShell/PowerShell)
 
 A hands-on, 10-module course that takes you from "what is PowerShell"
 to a working System Health Report automation script.
+
+</div>
+
+---
 
 ## Who this is for
 
@@ -14,12 +23,15 @@ to a working System Health Report automation script.
 
 No prior PowerShell experience required. Basic Windows familiarity assumed.
 
+See [`docs/who-is-this-for.md`](docs/who-is-this-for.md) for the full
+audience breakdown and recommended starting points.
+
 ## Course structure
 
 | Module | Topic | Status |
 |---|---|---|
-| 00 | Setup | ✅ |
-| 01 | What PowerShell Is | ✅ |
+| 00 | Setup | ⬜ |
+| 01 | What PowerShell Is | ⬜ |
 | 02 | Cmdlets & Help | ⬜ |
 | 03 | Variables & Types | ⬜ |
 | 04 | Pipeline | ⬜ |
@@ -29,6 +41,8 @@ No prior PowerShell experience required. Basic Windows familiarity assumed.
 | 08 | Error Handling | ⬜ |
 | 09 | Remoting | ⬜ |
 | 10 | Best Practices + Capstone | ⬜ |
+
+Full topic breakdown in [`docs/syllabus.md`](docs/syllabus.md).
 
 ## How to use this repo
 
@@ -54,12 +68,12 @@ PowerShell.
 
 **What it gives you for PowerShell:**
 
-- **Language Server (LSP)** — auto-complete, go-to-definition, hover docs
-- **Formatting** — explicit trigger via `:Format` or `<leader>cf`
-- **Linting** — diagnostics from the PowerShell LSP
-- **Debugging** — DAP integration with PowerShell adapters
-- **Syntax highlighting** — via treesitter and language packs
-- **Minimal, reproducible dependencies** — explicit tool management
+- **Language Server (LSP)** auto-complete, go-to-definition, hover docs
+- **Formatting** explicit trigger via `:Format` or `<leader>cf`
+- **Linting** diagnostics from the PowerShell LSP
+- **Debugging** DAP integration with PowerShell adapters
+- **Syntax highlighting** via treesitter and language packs
+- **Minimal, reproducible dependencies** explicit tool management
 
 **Quick install (Windows):**
 
